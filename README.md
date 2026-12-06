@@ -32,9 +32,10 @@ part of the 98k Team ([@98k-team](https://github.com/98k-team)).
 instant replay for windows. a rolling screen buffer you save with a hotkey.
 
 - keeps the last 15s to 5min in ram, `alt+f10` saves it, no record button
-- hardware encoding: nvenc, amf, quicksync, x264 or media foundation, first one that works
-- clip gallery with bookmarks, notes and search
-- lossless trim (no re-encode) and compress for discord
+- gpu encoding (nvenc, amf, quicksync), on amd and nvidia the picture never leaves the card
+- clip gallery with bookmarks and search, plus a built-in editor: split, speed, crop, fades
+- compress for discord to a size you pick, or copy the file straight to the clipboard
+- 11 themes plus any accent colour, optional add-ons (voice save, key overlay, clip sharing)
 - no account needed
 
 ![rust](https://img.shields.io/badge/rust-30363d?style=flat-square&labelColor=161b22&logo=rust&logoColor=white)
@@ -48,11 +49,9 @@ instant replay for windows. a rolling screen buffer you save with a hotkey.
 
 terminal animations in one small binary.
 
-- 33 effects: matrix, bonsai, pipes, clock, fire, aurora, life, maze, a 1-bit bad apple player and more
-- about 1 mb, no ncurses
-- truecolor with 256 color fallback, transparent background support
-- 21 themes, your terminal's own colors, or custom ones
-- interactive menu (`tab`) with search, speed, theme and auto cycle
+- 33 effects: matrix, bonsai, pipes, fire, aurora, life, a 1-bit bad apple player and more
+- about 1 mb, no ncurses, truecolor with 256 color fallback
+- 21 themes or your terminal's own colors, interactive menu on `tab`
 
 ```bash
 paru -S hyphen            # arch (aur)
@@ -62,11 +61,7 @@ hyphen cycle -e 20        # rotate every 20s
 
 <table>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/whoevenisxeno/hyphen/main/docs/img/terrain.png" alt="terrain" /></td>
 <td width="50%"><img src="https://raw.githubusercontent.com/whoevenisxeno/hyphen/main/docs/img/aurora.png" alt="aurora" /></td>
-</tr>
-<tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/whoevenisxeno/hyphen/main/docs/img/fire.png" alt="fire" /></td>
 <td width="50%"><img src="https://raw.githubusercontent.com/whoevenisxeno/hyphen/main/docs/img/bonsai.png" alt="bonsai" /></td>
 </tr>
 </table>
