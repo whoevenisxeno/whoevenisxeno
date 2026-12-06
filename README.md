@@ -29,14 +29,18 @@ part of the 98k Team ([@98k-team](https://github.com/98k-team)).
 
 <img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/assets/icon-256.png" width="96" alt="simpleclip logo" align="right" />
 
-instant replay for windows. a rolling screen buffer you save with a hotkey.
+it already happened, keep it anyway. a rolling screen buffer for windows: press `alt+f10` and the last 15s to 5min is an mp4.
 
-- keeps the last 15s to 5min in ram, `alt+f10` saves it, no record button
-- gpu encoding (nvenc, amf, quicksync), on amd and nvidia the picture never leaves the card
-- clip gallery with bookmarks and search, plus a built-in editor: split, speed, crop, fades
-- compress for discord to a size you pick, or copy the file straight to the clipboard
-- 11 themes plus any accent colour, optional add-ons (voice save, key overlay, clip sharing)
-- no account needed
+- no record button, no account, nothing uploaded
+- gpu encoded and light on your pc
+- built-in editor, compress for discord, 11 themes
+
+<table>
+<tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/docs/screenshots/home.png" alt="simpleclip home" /></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/docs/screenshots/editor.png" alt="simpleclip editor" /></td>
+</tr>
+</table>
 
 ![rust](https://img.shields.io/badge/rust-30363d?style=flat-square&labelColor=161b22&logo=rust&logoColor=white)
 ![windows](https://img.shields.io/badge/windows-30363d?style=flat-square&labelColor=161b22&logo=windows&logoColor=white)
