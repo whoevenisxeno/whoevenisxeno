@@ -27,7 +27,7 @@ part of the 98k Team ([@98k-team](https://github.com/98k-team)).
 
 ### [simpleclip](https://github.com/whoevenisxeno/simpleclip-windows)
 
-<img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/docs/screenshots/banner.png" alt="simpleclip: why go extra, when you can go simple. free and open source" width="100%" />
+<img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/docs/screenshots/banner.png?v=2" alt="simpleclip: why go extra, when you can go simple. free and open source" width="100%" />
 
 there are plenty of clippers. this one is free, open source and stays simple: press `alt+f10` and the last 15s to 5min is an mp4.
 
