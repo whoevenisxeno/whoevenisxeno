@@ -27,13 +27,14 @@ part of the 98k Team ([@98k-team](https://github.com/98k-team)).
 
 ### [simpleclip](https://github.com/whoevenisxeno/simpleclip-windows)
 
-<img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/assets/icon-256.png" width="96" alt="simpleclip logo" align="right" />
+<img src="https://raw.githubusercontent.com/whoevenisxeno/simpleclip-windows/main/docs/screenshots/banner.png" alt="simpleclip: why go extra, when you can go simple. free and open source" width="100%" />
 
-it already happened, keep it anyway. a rolling screen buffer for windows: press `alt+f10` and the last 15s to 5min is an mp4.
+there are plenty of clippers. this one is free, open source and stays simple: press `alt+f10` and the last 15s to 5min is an mp4.
 
-- no record button, no account, nothing uploaded
-- gpu encoded and light on your pc
-- built-in editor, compress for discord, 11 themes
+- **free**: no premium tier, no ads, no watermark, no account
+- **open source**: mit licensed, read every line or build it yourself
+- **simple**: no record button, nothing to start first, nothing uploaded
+- and it still has the good stuff: gpu encoding, a built-in editor, compress for discord
 
 <table>
 <tr>
