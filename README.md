@@ -59,7 +59,7 @@ terminal animations in one small binary.
 - 21 themes or your terminal's own colors, interactive menu on `tab`
 
 ```bash
-paru -S hyphen            # arch (aur)
+cargo install --git https://github.com/whoevenisxeno/hyphen
 hyphen bonsai             # one effect
 hyphen cycle -e 20        # rotate every 20s
 ```
@@ -107,4 +107,3 @@ hyphen cycle -e 20        # rotate every 20s
 | repo | what it is |
 | :-- | :-- |
 | [lazyswitcher](https://github.com/whoevenisxeno/lazyswitcher) | switch minecraft accounts in-game and auto reconnect to your server (fabric 1.21.11) |
-| [nebula-relay-url](https://github.com/whoevenisxeno/nebula-relay-url) | auto-updated nebulassh relay url |
